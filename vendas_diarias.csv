@@ -1,0 +1,13 @@
+id_transacao,produto,categoria,valor_venda,data
+1,Livro A,Ficção,50.00,2024-05-01
+2,Livro B,Não-Ficção,35.50,2024-05-01
+3,Livro C,Ficção,45.00,2024-05-02
+4,Livro B,Não-Ficção,35.50,2024-05-02
+5,Livro D,,75.00,2024-05-03
+6,Livro A,Ficção,50.00,2024-05-03
+7,Livro C,Ficção,45.00,2024-05-04
+8,Livro E,Romance,40.00,2024-05-04
+9,Livro A,Ficção,50.00,2024-05-05
+10,Livro F,Fantasia,60.00,2024-05-05
+11,Livro G,,80.00,2024-05-06
+12,Livro C,Ficção,45.00,2024-05-06

@@ -1,0 +1,13 @@
+id_transacao,produto,categoria,valor_venda,data
+29,Livro M,Não-Ficção,38.00,2024-05-15
+30,Livro H,Aventura,65.00,2024-05-15
+31,Livro C,Ficção,48.00,2024-05-16
+32,Livro J,Ficção,55.00,2024-05-16
+33,Livro N,Romance,48.00,2024-05-17
+34,Livro O,História,75.00,2024-06-01
+35,Livro P,Fantasia,85.00,2024-06-02
+36,Livro Q,,50.00,2024-06-03
+37,Livro R,Ficção,62.00,2024-06-04
+38,Livro S,Romance,40.00,2024-07-01
+39,Livro T,História,78.00,2024-07-02
+40,Livro C,Ficção,45.00,2024-07-03
